@@ -1,0 +1,25 @@
+Профилирование на 16000 привычках, 20 прогонов каждого режима
+Топ-15 функций по суммарному времени (cumulative):
+         3920864 function calls in 0.784 seconds
+
+   Ordered by: cumulative time
+   List reduced from 22 to 15 due to restriction <15>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+       60    0.000    0.000    0.784    0.013 C:\Users\irako\.vscode\cli\src\habit_cli\decorators\tools.py:53(wrapper)
+       20    0.000    0.000    0.438    0.022 C:\Users\irako\.vscode\cli\src\habit_cli\analyzers\analyzer.py:72(stats)
+       80    0.108    0.001    0.438    0.005 {built-in method builtins.sum}
+  2440000    0.231    0.000    0.231    0.000 {method 'get' of 'dict' objects}
+       20    0.125    0.006    0.218    0.011 C:\Users\irako\.vscode\cli\src\habit_cli\analyzers\analyzer.py:62(analyze)
+       20    0.002    0.000    0.128    0.006 C:\Users\irako\.vscode\cli\src\habit_cli\pipeline\processor.py:17(process)
+   320020    0.056    0.000    0.086    0.000 C:\Users\irako\.vscode\cli\src\habit_cli\analyzers\analyzer.py:79(<genexpr>)
+   320020    0.053    0.000    0.082    0.000 C:\Users\irako\.vscode\cli\src\habit_cli\analyzers\analyzer.py:83(<genexpr>)
+   320020    0.052    0.000    0.082    0.000 C:\Users\irako\.vscode\cli\src\habit_cli\analyzers\analyzer.py:80(<genexpr>)
+   200020    0.050    0.000    0.079    0.000 C:\Users\irako\.vscode\cli\src\habit_cli\analyzers\analyzer.py:85(<genexpr>)
+       20    0.042    0.002    0.071    0.004 C:\Users\irako\.vscode\cli\src\habit_cli\factories\transformers.py:12(streak_filter)
+       20    0.036    0.002    0.055    0.003 C:\Users\irako\.vscode\cli\src\habit_cli\factories\transformers.py:29(done_filter)
+   320000    0.030    0.000    0.030    0.000 {method 'strip' of 'str' objects}
+      140    0.000    0.000    0.000    0.000 C:\Users\irako\AppData\Local\Programs\Python\Python313\Lib\logging\__init__.py:1497(debug)
+      100    0.000    0.000    0.000    0.000 {built-in method builtins.len}
+
+
