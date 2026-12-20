@@ -1,0 +1,10 @@
+[
+  {"name": "Зарядка", "category": "здоровье", "streak": 5, "done_today": true, "days_done": 12, "days_total": 14},
+  {"name": "Чтение", "category": "саморазвитие", "streak": 3, "done_today": false, "days_done": 8, "days_total": 14},
+  {"name": "Медитация", "category": "здоровье", "streak": 7, "done_today": true, "days_done": 13, "days_total": 14},
+  {"name": "Английский", "category": "саморазвитие", "streak": 0, "done_today": false, "days_done": 4, "days_total": 14},
+  {"name": "Прогулка", "category": "здоровье", "streak": 2, "done_today": true, "days_done": 9, "days_total": 14},
+  {"name": "Вода 2л", "category": "здоровье", "streak": 7, "done_today": true, "days_done": 14, "days_total": 14},
+  {"name": "Код без соцсетей", "category": "продуктивность", "streak": 1, "done_today": false, "days_done": 5, "days_total": 14},
+  {"name": "Ранний подъём", "category": "продуктивность", "streak": 4, "done_today": true, "days_done": 10, "days_total": 14}
+]
