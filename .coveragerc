@@ -1,0 +1,9 @@
+[run]
+source =
+    src
+    main
+
+[report]
+omit =
+    */__pycache__/*
+    tests/*

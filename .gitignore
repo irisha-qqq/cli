@@ -1,0 +1,21 @@
+# Кэш Python
+__pycache__/
+*.py[cod]
+
+# Виртуальное окружение
+.venv/
+venv/
+
+# Логи и результаты работы программы
+data/app.log
+data/app.log.*
+data/output.json
+
+# Отчёты покрытия
+.coverage
+htmlcov/
+
+# Файлы профилирования
+*.prof
+*.out
+*.lprof
